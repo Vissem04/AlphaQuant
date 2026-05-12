@@ -4,4 +4,4 @@ yfinance
 pandas
 numpy
 requests
-FinanceDataReader
+finance-datareader
